@@ -108,7 +108,7 @@ Desde la parte de la vista de despliegue, podemos hacer referencia a la arquitec
 **_proyecto:_**
 En primera instancia dividimos nuestro proyecto en lo que es código de desarrollo, carpeta llamada src, y tests, llamada test.
 
-**src:_**
+**_src:_**
 En la parte src, tenemos la siguiente rama de subcarpetas: main, java, ar, fiuba, tdd, tp.
 Una vez allí podemos observar que tenemos dos paquetes: "games" y "red".
 
