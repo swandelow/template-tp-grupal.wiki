@@ -1,5 +1,7 @@
 # Vista Lógica
 
+## Game
+
 En esta sección se realizará una breve descripción de las clases e interfaces involucradas para implementar los juegos en el motor.
 
 En primer lugar se especificará la estructura general de los juegos, y en un segundo lugar se añadirá una descripción más detallada de las clases que vayan siendo mencionadas.
@@ -98,8 +100,13 @@ Pasos para añadir un nuevo juego:
 
 1. Añadir en el GameEnum un enumerado del juego nuevo, con su nombre y una instancia del mismo.
 
+## Red
+
+Servidor ofrece la posibilidad de jugar diversos juegos como el Fetch Quest, Open Door, Open Door 2, Torres de Hanoi, Wolf Sheep and Cabbage, Objeto Maldito y Busqueda del Tesoro. En el se pueden conectar varios clientes y que cada uno tenga la posibilidad de jugar algún juego desde un Puerto especifico.  Los clientes podrán realizar diferentes comandos como Look Around, Pick, Open, Examine, Cross dependiendo el Juego en el que estén. En caso de que el usuario ingrese un comando incorrecto, el Servidor le informara de que el comando es desconocido. Por otro lado los Clientes también podrán hacer Help para informarse de los comandos posibles que pueden realizar y Exit en caso de que el cliente desee retirarse del juego.
+
 # Vista de Procesos
 
+El servidor tiene varios puertos, en donde cada uno tiene un Juego. Para que pueda escuchar, y ofrecer servicios a varios clientes al mismo tiempo, se implemento con varios threads. Esta el thread principal, que es el que atiende al usuario, y puede realizar acciones como load [game] y exit. Luego hay otro thread en el cual se deja al servidor “escuchando” pedidos de conexión. Si un Cliente desea conectarse, este deberá seleccionar desde donde y cual es el puerto. El Servidor recibirá el pedido de conexión y creara un nuevo thread especifico para dicho Cliente en ese puerto, pudiendo así establecerse la conexión y  darle el servicio del juego que esta cargado en dicho puerto.
 # Vista de Componentes
 
 # Vista de Despliegue
