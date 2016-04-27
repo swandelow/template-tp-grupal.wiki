@@ -104,3 +104,5 @@ Pasos para añadir un nuevo juego:
 1. Implementar el método registerKnownActions() para añadir a this.knownActions las acciones que soporta el juego y los métodos que van a realizar cada una.
 
 1. Implementar los métodos que resuelven las Action.
+
+1. Añadir en el GameEnum un enumerado del juego nuevo, con su nombre y una instancia del mismo.
