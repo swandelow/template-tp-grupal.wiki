@@ -112,13 +112,13 @@ En primera instancia dividimos nuestro proyecto en lo que es código de desarrol
 En la parte src, tenemos la siguiente rama de subcarpetas: main, java, ar, fiuba, tdd, tp.
 Una vez allí podemos observar que tenemos dos paquetes: "games" y "red".
 
-**games:_**
+**_games:_**
 Como bien lo indica cada nombre de ambas carpetas, en games tenemos todo lo que tiene que ver con el juego en sí; en otras palabras, los juegos separados cada uno con sus respectivas carpetas, mas las clases extras que cada juego requiera.
 
-**red:_**
+**_red:_**
 En la carpeta de red tenemos dos sub-carpetas; una de cliente y otra de servidor. En la carpeta cliente se encuentra la clase Cliente que es la que tiene la responsabilidad de interactuar con los jugadores. Las instrucciones que ingrese cada jugador, las toma el cliente y la manda al servidor al cual se encuentra conectado. Además de las sub-carpetas recién mencionadas, tenemos los "main" cliente servidor, el cual le da paso a la ejecución de cada uno. 
 
-**test:_**
+**_test:_**
 En la parte de los test, se hace una secuencia de directorios similar a src: java, ar, fiuba, tdd, tp; que desde tp se despliegan dos carpetas al igual que en el caso anterior: games y red.
 En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego, en la carpeta games, y test de un interprete de comandos en la carpeta de red.
 
