@@ -113,20 +113,20 @@ El servidor tiene varios puertos, en donde cada uno tiene un Juego. Para que pue
 Desde la parte de la vista de despliegue, podemos hacer referencia a la arquitectura del proyecto que utilizamos para llevar a cabo el Tp1.
 
 **_proyecto:_**
-En primera instancia dividimos nuestro proyecto en lo que es código de desarrollo, carpeta llamada src, y tests, llamada test.
+En primera instancia dividimos nuestro proyecto en lo que es código de desarrollo (carpeta llamada src) y tests (carpeta llamada test).
 
 **_src:_**
-En la parte src, tenemos la siguiente rama de subcarpetas: main, java, ar, fiuba, tdd, tp.
-Una vez allí podemos observar que tenemos dos paquetes: "games" y "red".
+En _src_ nos encontramos la siguiente rama de subcarpetas: _main_, _java_, _ar_, _fiuba_, _tdd_, _tp_.
+Una vez allí podemos observar que las ramas se dividen en dos paquetes: _games_ y _red_
 
 **_games:_**
-Como bien lo indica cada nombre de ambas carpetas, en games tenemos todo lo que tiene que ver con el juego en sí; en otras palabras, los juegos separados cada uno con sus respectivas carpetas, mas las clases extras que cada juego requiera.
+Como bien lo indica cada nombre de ambos paquetes, en games tenemos todo lo que tiene que ver con el juego en sí; en otras palabras, cada juego tiene su respectivo paquete, donde en cada uno de ellos se centra toda la funcionalidad de cada juego. Además de los paquetes mencionados, podemos encontrarnos con otros paquetes: _creation_ (alberga todos los juegos disponibles del sistema, junto con la creación de los mismos), _exceptions_ e _items_ (todos los items disponibles que utilizan los juegos)
 
 **_red:_**
-En la carpeta de red tenemos dos sub-carpetas; una de cliente y otra de servidor. En la carpeta cliente se encuentra la clase Cliente que es la que tiene la responsabilidad de interactuar con los jugadores. Las instrucciones que ingrese cada jugador, las toma el cliente y la manda al servidor al cual se encuentra conectado. Además de las sub-carpetas recién mencionadas, tenemos los "main" cliente servidor, el cual le da paso a la ejecución de cada uno. 
+El paquete red centra la funcionalidad de conexión, comunicación e interacción entre el cliente y el servidor. Aquí tenemos dos sub-paquetes; una de _cliente _y otra de _servidor_. En la carpeta cliente se encuentra la clase Cliente que es la que tiene la responsabilidad de interactuar con los jugadores; las instrucciones que ingrese cada jugador, las toma el cliente y la manda al servidor al cual se encuentra conectado. En el paquete _servidor_ tenemos la funcionalidad de recibir lo que el cliente mandó, procesarlo, mandarle dicha petición al juego y por último enviarle al cliente la respuesta que nos dió el juego. Es importante remarcar que aquí, en el _servidor_, es donde se realiza la interacción de manera abstracta y genérica con el juego, independientemente del juego en sí.
 
 **_test:_**
 En la parte de los test, se hace una secuencia de directorios similar a src: java, ar, fiuba, tdd, tp; que desde tp se despliegan dos carpetas al igual que en el caso anterior: games y red.
-En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego, en la carpeta games, y test de un interprete de comandos en la carpeta de red.
+En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y de red, dependiendo del paquete.
 
 # Vista de Escenarios
