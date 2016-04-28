@@ -1,5 +1,6 @@
 # Vista Lógica
 
+![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_juegos.png)
 El servidor ofrece la posibilidad de jugar diversos juegos: _Fetch Quest_, _Open Door_, _Open Door 2_, _Torres de Hanoi_, _Wolf Sheep and Cabbage_, _Objeto Maldito_ y _Búsqueda del Tesoro_.
 En dicho servidor se pueden conectar varios clientes y cada uno tiene la posibilidad de jugar a cualquier juego de los mencionados anteriormente, desde un Puerto especifico. El cliente debe ingresar a que puerto conectarse previamente, a lo que el servidor le dará una bienvenida, indicándole que numero de usuario es y que juego jugará.
 Una vez que los clientes estén conectados al servidor, podrán realizar una serie diversa de comandos, como por ejemplo Look Around, Pick, Open, Examine, Cross, dependiendo el Juego en el que estén. En caso de que el usuario ingrese un comando incorrecto, el Servidor le informará que el comando es desconocido. Por otro lado los Clientes también podrán hacer _Help_ para informarse de los comandos posibles que pueden realizar y _Exit_ en caso de que el cliente desee retirarse del juego.
