@@ -1,6 +1,6 @@
-1. # Vista Lógica
+# Vista Lógica
 
-1. 1. ## Game
+## Game
 
 En esta sección se realizará una breve descripción de las clases e interfaces involucradas para implementar los juegos en el motor.
 
