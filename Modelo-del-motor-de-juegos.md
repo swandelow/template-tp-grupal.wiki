@@ -105,4 +105,4 @@ Pasos para añadir un nuevo juego:
 
 1. Implementar los métodos que resuelven las Action.
 
-1. Añadir en el GameEnum un enumerado del juego nuevo, con su nombre y una instancia del mismo.
+1. Una vez que el juego está implementado, solamente hay que añadir en el GameEnum un enumerado del juego nuevo, con su nombre y una instancia del mismo.
