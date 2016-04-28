@@ -49,3 +49,21 @@ En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y 
 * Los juegos son parte del sistema, y están guardados en un componente específico dentro del mismo.
 
 # Vista de Escenarios
+
+En primera instancia realizamos un reconocimiento de actores: _Server Admin_, _Player_ y _Server_.
+
+**_Server: _** Actor que da soporte al sistema, interactuando de manera continua entre los distintos juegos y los distintos clientes que están participando en dichos juegos.
+
+**_Server Admin:_** Actor que tiene la responsabilidad de controlar el servidor del sistema.
+1. _**Set games:**_ El _Server Admin_ inicializa todo el sistema levantando el _Server_ y eligiendo un solo juego a cargarse por cada puerto que el mismo escuche.
+
+1. _**Exit:**_ El _Server Admin_ puede realizar una suspensión del servicio de todos los juegos, en el momento que lo desee, dando de baja al _Server_.
+
+**_Player: _**Actor que ejecuta los juegos.
+1. **_Enter in Game:_** Cada _Player_ puede conectarse al _Server_ en un puerto en particular, cuando lo desee. De esta manera se inicia el juego de dicho puerto, para ese _Player_.
+
+1. **_Play Game:_** El _Player_ interactua con los distintos comandos del juego correspondiente hasta ganar el juego.
+
+1. **_Help:_** El _Player_ tiene la funcionalidad disponible de ejecutar Help, al cual el sistema le va a listar todos los comandos disponibles para poder seguir jugando.
+
+1. **_Exit:_** El _Player_ tiene la posibilidad de salir del juego en el momento que así lo desee. Cuando este escenario se da, el sistema informa que el juego se terminó y que el _Player_ se desconectó del servidor.
