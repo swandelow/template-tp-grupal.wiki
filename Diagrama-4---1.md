@@ -30,5 +30,10 @@ En la parte de los test, se hace una secuencia de directorios similar a _src_: _
 En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y de red, dependiendo del paquete.
 
 # Vista de Física
+* El sistema se compone de un servidor y los clientes que se quieren conectar al mismo.
+* El servidor soporta tener varios puertos distintos escuchando.
+* El cliente interacciona con el servidor con una conexión establecida con el protocolo TCP/IP.
+* Una vez que el servidor recibe una instrucción de algún cliente, se conecta con el juego para que el mismo atienda las peticiones del cliente.
+* Los juegos son parte del sistema, y están guardados en un componente específico dentro del mismo.
 
 # Vista de Escenarios
