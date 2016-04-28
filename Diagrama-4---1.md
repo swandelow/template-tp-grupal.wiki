@@ -8,7 +8,6 @@ La conexión finalizará desde el cliente, si el mismo ingresa exit, como se men
 # Vista de Procesos
 
 El servidor tiene varios puertos, en donde cada uno tiene un Juego. Para que pueda escuchar, y ofrecer servicios a varios clientes al mismo tiempo, se implemento con varios threads. Esta el thread principal, que es el que atiende al usuario, y puede realizar acciones como load game [game] y exit. Luego hay otro thread en el cual se deja al servidor “escuchando” pedidos de conexión. Si un Cliente desea conectarse, este deberá seleccionar desde donde y cual es el puerto. El Servidor recibirá el pedido de conexión y creara un nuevo thread especifico para dicho Cliente en ese puerto, pudiendo así establecerse la conexión y  darle el servicio del juego que esta cargado en dicho puerto.
-# Vista de Componentes
 
 # Vista de Despliegue
 Desde la parte de la vista de despliegue, podemos hacer referencia a la arquitectura del proyecto que utilizamos para llevar a cabo el Tp1.
@@ -29,5 +28,7 @@ El paquete red centra la funcionalidad de conexión, comunicación e interacció
 **_test:_**
 En la parte de los test, se hace una secuencia de directorios similar a _src_: _java_, _ar_, _fiuba_, _tdd_, _tp_; que desde _tp_ se despliegan dos carpetas al igual que en el caso anterior: _games_ y _red_.
 En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y de red, dependiendo del paquete.
+
+# Vista de Física
 
 # Vista de Escenarios
