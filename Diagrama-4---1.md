@@ -52,6 +52,9 @@ En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y 
 
 # Vista de Escenarios
 
+
+![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_casos_de_uso.png)
+
 En primera instancia realizamos un reconocimiento de actores: _Server_, _Server Admin_ y _Player_.
 
 **_Server:_** Actor que da soporte al sistema, interactuando de manera continua entre los distintos juegos y los distintos clientes que están participando en dichos juegos.
