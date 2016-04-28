@@ -1,4 +1,4 @@
-En este proyecto vamos a utilizar en el Workflow:
+En este proyecto vamos a utilizar el siguiente Workflow:
 
 - _**Master**_: branch donde van a ir las versiones que se encuentren en condiciones de Release, es decir sin errores, ni warnings, ni tests que no pasen, ni nada que genere conflicto. Tiene como condición primordial que nunca se suba una versión que no ande. 
 
