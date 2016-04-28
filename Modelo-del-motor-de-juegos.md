@@ -20,7 +20,7 @@ Además se cuenta con una clase abstracta llamada **AbstractGame** que implement
 
 El método start() realizará una inicialización de un map llamado knownActions que registrará todas las acciones que realiza el juego, cada una asociada al método que la implementa. Así la key del map será una **Action** y su valor un **ActionFunction**. 
 
-El método play() recibe un parámetro **Command** que indicará al Game qué Action debe realizar y los argumentos que la misma debe recibir.  Primero realizará una verificación para comprobar que el juego pueda resolver la Action pedida, y en caso de que no pueda hacerlo devolverá un mensaje de error para mostrarle al jugador. En caso contrario, ejecutará el método que haya sido asociado a la Action y le pasará los siguientes parámetros: itemName y argument. También comprobará que el juego no haya terminado, lo cual se realizará a través del método isFinished(), que mencionamos previamente. En caso de que el juego se encuentre finalizado devolverá el mensaje de final de juego, recibido en el constructor.
+El método play() recibe un parámetro **Command** que indicará al Game qué Action debe realizar y los argumentos que la misma debe recibir.  Primero realizará una verificación para comprobar que el juego pueda resolver la Action pedida, y en caso de que no pueda hacerlo devolverá un mensaje de error para mostrarle al jugador. En caso contrario, ejecutará el método que haya sido asociado a la Action y le pasareá los siguientes parámetros: itemName y argument. También comprobará que el juego no haya terminado, lo cual se realizará a través del método isFinished(), que mencionamos previamente. En caso de que el juego se encuentre finalizado devolverá el mensaje de final de juego, recibido en el constructor.
 
 Finalmente, la clase AbstractGame cuenta con dos métodos abstractos llamados doStart() y registerKnownActions() que cada juego que extienda de ella deberá implementar. Ambos serán llamados en el método start().
 
@@ -57,7 +57,7 @@ ActionFunction es una FunctionalInterface que tiene un único método: execute()
 
 **Item:**
 
-Los objetos de la clase Item modelan los distintos elementos con los que cuenta cada juego. Todos los items que se vayan agregando en los juegos deberán extender de la clase Item. Así por ejemplo, los items del juego de las Torres de Hanoi podrían ser objetos de la clase Disk. Item cuenta con un atributo "name" que representa el nombre identificatorio del item y un atributo "descripcion" que contiene justamente una descripción del mismo (tamaño, características, etc).
+Los objetos de la clase Item modelan los distintos elementos con los que cuenta cada juego. Todos los items que se vayan agregando en los juegos deberán extender de la clase Item. Así por ejemplo, los items del juego de las Torres de Hanoi podrían ser objetos de la clase Disk. Item cuenta con un atributo "name" que representa el nombre identificatorio del item y un atributo "description" que contiene justamente una descripción del mismo (tamaño, características, etc).
 
 **Character:**
 
