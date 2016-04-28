@@ -52,14 +52,14 @@ En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y 
 
 En primera instancia realizamos un reconocimiento de actores: _Server Admin_, _Player_ y _Server_.
 
-**_Server: _** Actor que da soporte al sistema, interactuando de manera continua entre los distintos juegos y los distintos clientes que están participando en dichos juegos.
+**_Server:_** Actor que da soporte al sistema, interactuando de manera continua entre los distintos juegos y los distintos clientes que están participando en dichos juegos.
 
 **_Server Admin:_** Actor que tiene la responsabilidad de controlar el servidor del sistema.
-1. _**Set games:**_ El _Server Admin_ inicializa todo el sistema levantando el _Server_ y eligiendo un solo juego a cargarse por cada puerto que el mismo escuche.
+1. _**Load games:**_ El _Server Admin_ inicializa todo el sistema levantando el _Server_ y eligiendo un solo juego a cargarse por cada puerto que el mismo escuche.
 
 1. _**Exit:**_ El _Server Admin_ puede realizar una suspensión del servicio de todos los juegos, en el momento que lo desee, dando de baja al _Server_.
 
-**_Player: _**Actor que ejecuta los juegos.
+**_Player:_**Actor que ejecuta los juegos.
 1. **_Enter in Game:_** Cada _Player_ puede conectarse al _Server_ en un puerto en particular, cuando lo desee. De esta manera se inicia el juego de dicho puerto, para ese _Player_.
 
 1. **_Play Game:_** El _Player_ interactua con los distintos comandos del juego correspondiente hasta ganar el juego.
