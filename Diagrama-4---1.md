@@ -6,7 +6,9 @@
 
 ## Diagrama de Clases: _red_
 
-![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_cliente_servidor.png)
+## Diagrama de Secuencia: _red_
+
+![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_secuencia_cliente_servidor.png)
 
 ## Descripción
 
