@@ -49,7 +49,7 @@ El paquete red centra la funcionalidad de conexión, comunicación e interacció
 En la parte de los test, se hace una secuencia de directorios similar a _src_: _java_, _ar_, _fiuba_, _tdd_, _tp_; que desde _tp_ se despliegan dos carpetas al igual que en el caso anterior: _games_ y _red_.
 En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y de red, dependiendo del paquete.
 
-# Vista de Física
+# Vista Física
 * El sistema se compone de un servidor y los clientes que se quieren conectar al mismo.
 * El servidor soporta tener varios puertos distintos escuchando.
 * El cliente interacciona con el servidor con una conexión establecida con el protocolo TCP/IP.
