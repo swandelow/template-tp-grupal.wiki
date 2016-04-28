@@ -25,6 +25,7 @@ El servidor tiene varios puertos, en donde cada uno tiene un Juego. Para que pue
 
 # Vista de Despliegue
 
+## Diagrama de Componentes
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_paquetes.png)
 
 Desde la parte de la vista de despliegue, podemos hacer referencia a la arquitectura del proyecto que utilizamos para llevar a cabo el Tp1.
