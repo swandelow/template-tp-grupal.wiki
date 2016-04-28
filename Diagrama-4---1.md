@@ -1,5 +1,7 @@
 # Vista Lógica
 
+## Diagrama de Clases games
+
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_juegos.png)
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_cliente_servidor.png)
 
