@@ -24,6 +24,9 @@ La conexión finalizará desde el cliente, si el mismo ingresa exit, como se men
 El servidor tiene varios puertos, en donde cada uno tiene un Juego. Para que pueda escuchar, y ofrecer servicios a varios clientes al mismo tiempo, se implemento con varios threads. Esta el thread principal, que es el que atiende al usuario, y puede realizar acciones como load game [game] y exit. Luego hay otro thread en el cual se deja al servidor “escuchando” pedidos de conexión. Si un Cliente desea conectarse, este deberá seleccionar desde donde y cual es el puerto. El Servidor recibirá el pedido de conexión y creara un nuevo thread especifico para dicho Cliente en ese puerto, pudiendo así establecerse la conexión y  darle el servicio del juego que esta cargado en dicho puerto.
 
 # Vista de Despliegue
+
+![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_paquetes.png)
+
 Desde la parte de la vista de despliegue, podemos hacer referencia a la arquitectura del proyecto que utilizamos para llevar a cabo el Tp1.
 
 **_proyecto:_**
