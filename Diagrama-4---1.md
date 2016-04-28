@@ -52,6 +52,7 @@ En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y 
 
 # Vista de Escenarios
 
+## Diagrama de Casos de Uso
 
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_casos_de_uso.png)
 
