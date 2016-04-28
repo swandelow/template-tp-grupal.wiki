@@ -126,7 +126,7 @@ Como bien lo indica cada nombre de ambos paquetes, en games tenemos todo lo que 
 El paquete red centra la funcionalidad de conexión, comunicación e interacción entre el cliente y el servidor. Aquí tenemos dos sub-paquetes; una de _cliente_ y otra de _servidor_. En la carpeta cliente se encuentra la clase Cliente que es la que tiene la responsabilidad de interactuar con los jugadores; las instrucciones que ingrese cada jugador, las toma el cliente y la manda al servidor al cual se encuentra conectado. En el paquete _servidor_ tenemos la funcionalidad de recibir lo que el cliente mandó, procesarlo, mandarle dicha petición al juego y por último enviarle al cliente la respuesta que nos dió el juego. Es importante remarcar que aquí, en el _servidor_, es donde se realiza la interacción de manera abstracta y genérica con el juego, independientemente del juego en sí.
 
 **_test:_**
-En la parte de los test, se hace una secuencia de directorios similar a src: java, ar, fiuba, tdd, tp; que desde tp se despliegan dos carpetas al igual que en el caso anterior: games y red.
+En la parte de los test, se hace una secuencia de directorios similar a _src_: _java_, _ar_, _fiuba_, _tdd_, _tp_; que desde _tp_ se despliegan dos carpetas al igual que en el caso anterior: _games_ y _red_.
 En estas dos carpetas nos vamos a encontrar con tests unitarios de cada juego y de red, dependiendo del paquete.
 
 # Vista de Escenarios
