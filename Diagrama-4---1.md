@@ -3,7 +3,12 @@
 ## Diagrama de Clases: _games_
 
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_juegos.png)
+
+## Diagrama de Clases: _red_
+
 ![](https://github.com/swandelow/template-tp-grupal/blob/develop/docs/diagrama_de_clases_cliente_servidor.png)
+
+## Descripción
 
 El servidor ofrece la posibilidad de jugar diversos juegos: _Fetch Quest_, _Open Door_, _Open Door 2_, _Torres de Hanoi_, _Wolf Sheep and Cabbage_, _Objeto Maldito_ y _Búsqueda del Tesoro_.
 En dicho servidor se pueden conectar varios clientes y cada uno tiene la posibilidad de jugar a cualquier juego de los mencionados anteriormente, desde un Puerto especifico. El cliente debe ingresar a que puerto conectarse previamente, a lo que el servidor le dará una bienvenida, indicándole que numero de usuario es y que juego jugará.
